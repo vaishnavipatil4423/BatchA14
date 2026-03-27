@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test" parallel="classes">
+    <classes>
+      <class name="Basics.CreatingDependency2"/>
+      <class name="Basics.Priority2"/>
+      <class name="DataProvider.ReadFromExcle"/>
+      <class name="Basics.ChronologicalOrder2"/>
+      <class name="Basics.CreatingDependency"/>
+      <class name="Basics.TestNgmethod"/>
+      <class name="Basics.HybridClass"/>
+      <class name="DataProvider.Readproperties1"/>
+      <class name="DataProvider.DiffrentData"/>
+      <class name="Basics.ChronologicalOrder"/>
+      <class name="TestngFeatures.testCase1"/>
+      <class name="DataProvider.PrimeNo"/>
+      <class name="Basics.Order3"/>
+      <class name="DataProvider.OddAndEven"/>
+      <class name="DataProvider.LastProgram"/>
+      <class name="Basics.PriorityClass"/>
+      <class name="DataProvider.DataProviderDDT"/>
+      <class name="Basics.TestCase1"/>
+      <class name="DataProvider.Reversestring"/>
+      <class name="DataProvider.CountCharacters"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
